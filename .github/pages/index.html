@@ -66,9 +66,9 @@ footer{margin-top:18px;font-size:13px;color:var(--mut)}
  var pick=function(l){document.documentElement.lang=l==='pt'?'pt-BR':'en';
   document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
   document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
-  try{localStorage.setItem('lang2',l)}catch(e){}};
- var saved=null;try{saved=localStorage.getItem('lang2')}catch(e){}
- var l=saved==='pt'?'pt':'en'; // abre em inglês; português só se a pessoa escolher PT
+  try{localStorage.setItem('lang',l)}catch(e){}};
+ var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+ var l=saved||((navigator.language||'').toLowerCase().indexOf('pt')===0?'pt':'en');
  pick(l);
  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){pick(b.dataset.l)}});
 })();
