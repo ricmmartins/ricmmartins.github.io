@@ -1,18 +1,77 @@
 <!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Ricardo Martins</title>
-  </head>
-  <body>
-    <main>
-      <h1>Ricardo Martins</h1>
-      <ul>
-        <li><a href="https://ricardomartins.com.br/">Blog em português</a></li>
-        <li><a href="https://rmmartins.com/">Blog in English</a></li>
-        <li><a href="https://github.com/ricmmartins">GitHub</a></li>
-      </ul>
-    </main>
-  </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ricardo Martins</title>
+<meta name="description" content="Ricardo Martins, Principal Cloud Solution Architect at Microsoft. Blogs in English and Portuguese, GitHub and social links.">
+<meta property="og:title" content="Ricardo Martins">
+<meta property="og:description" content="Principal Cloud Solution Architect at Microsoft. Writing about cloud, Azure and AI infrastructure, in English and Portuguese.">
+<meta property="og:image" content="https://ricmmartins.github.io/avatar.jpg">
+<meta property="og:type" content="profile">
+<link rel="icon" href="avatar.jpg">
+<style>
+:root{color-scheme:light dark;
+ --bg1:light-dark(#eef4fb,#0d1620);--bg2:light-dark(#f9fbfe,#121e2a);--card:light-dark(#ffffffd9,#16222ed9);--ink:light-dark(#11263b,#e7eef5);
+ --mut:light-dark(#4c6176,#9fb1c2);--line:light-dark(#d5e1ec,#26384a);--acc:light-dark(#0f5cad,#6fb0f5);--acc2:light-dark(#e8f1fb,#1a2c3e)}
+*{box-sizing:border-box}
+html,body{margin:0}body{min-height:100vh;min-height:100dvh}
+body{font:400 17px/1.6 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink);
+ background:radial-gradient(1200px 600px at 15% -10%,light-dark(#d7e8fa,#173049) 0,transparent 60%),radial-gradient(900px 500px at 110% 110%,light-dark(#dcefe9,#12322d) 0,transparent 55%),linear-gradient(160deg,var(--bg1),var(--bg2));
+ display:grid;place-items:center;padding:max(32px,env(safe-area-inset-top)) 18px max(32px,env(safe-area-inset-bottom))}
+main{width:min(640px,100%);background:var(--card);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:24px;padding:40px 36px 30px;box-shadow:0 20px 60px -30px light-dark(#0f3b6680,#00000099);text-align:center}
+.lang{display:flex;justify-content:flex-end;gap:6px;margin:-16px -12px 4px 0}
+.lang button{font:600 12px/1 ui-monospace,"Cascadia Mono",Consolas,monospace;padding:6px 9px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg2);border-color:var(--ink)}
+.ph{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid var(--card);box-shadow:0 0 0 3px var(--acc),0 12px 30px -12px #0f3b6699}
+h1{margin:18px 0 2px;font-size:32px;line-height:1.15;letter-spacing:-.01em}
+.role{margin:0;color:var(--acc);font-weight:600}
+.bio{margin:16px auto 26px;max-width:46ch;color:var(--mut)}
+.blogs{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left}
+.blog{display:flex;flex-direction:column;gap:4px;padding:18px 18px 16px;border-radius:16px;border:1px solid var(--line);background:var(--acc2);color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s,border-color .15s}
+.blog:hover,.blog:focus-visible{transform:translateY(-2px);border-color:var(--acc);box-shadow:0 10px 24px -14px #0f3b6688;outline:none}
+.blog .tag{font:600 11.5px/1 ui-monospace,"Cascadia Mono",Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.blog b{font-size:18px}
+.blog span:last-child{font-size:14.5px;color:var(--mut)}
+.soc{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:26px 0 6px;padding:0;list-style:none}
+.soc a{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);color:var(--ink);background:transparent;transition:background .15s,color .15s,border-color .15s}
+.soc a:hover,.soc a:focus-visible{background:var(--ink);color:var(--bg2);border-color:var(--ink);outline:none}
+.soc svg{width:21px;height:21px;fill:currentColor}
+footer{margin-top:18px;font-size:13px;color:var(--mut)}
+@media(max-width:520px){main{padding:30px 20px 24px}.blogs{grid-template-columns:1fr}h1{font-size:28px}.lang{margin:-8px -4px 4px 0}}
+@media(prefers-reduced-motion:reduce){.blog,.soc a{transition:none}.blog:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+ <div class="lang" role="group" aria-label="Language / Idioma"><button data-l="en" aria-pressed="true">EN</button><button data-l="pt" aria-pressed="false">PT</button></div>
+ <img class="ph" src="avatar.jpg" width="132" height="132" alt="Ricardo Martins">
+ <h1>Ricardo Martins</h1>
+ <p class="role" data-en="Principal Cloud Solution Architect at Microsoft" data-pt="Principal Cloud Solution Architect na Microsoft">Principal Cloud Solution Architect at Microsoft</p>
+ <p class="bio" data-en="I write about cloud, Azure and AI infrastructure, in English and in Portuguese. Here are the two blogs and where to find me." data-pt="Escrevo sobre cloud, Azure e infraestrutura de AI, em português e em inglês. Aqui estão os dois blogs e onde me encontrar.">I write about cloud, Azure and AI infrastructure, in English and in Portuguese. Here are the two blogs and where to find me.</p>
+ <div class="blogs">
+  <a class="blog" href="https://rmmartins.com/" lang="en"><span class="tag">English</span><b>rmmartins.com</b><span data-en="Blog in English" data-pt="Blog em inglês">Blog in English</span></a>
+  <a class="blog" href="https://ricardomartins.com.br/" lang="pt-BR"><span class="tag">Português</span><b>ricardomartins.com.br</b><span data-en="Blog in Portuguese" data-pt="Blog em português">Blog in Portuguese</span></a>
+ </div>
+ <ul class="soc">
+  <li><a href="https://github.com/ricmmartins" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a></li>
+  <li><a href="https://www.linkedin.com/in/ricmmartins" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+  <li><a href="https://twitter.com/ricmmartins" aria-label="X (Twitter)" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.2h3.68l-8.04 9.19L24 22.8h-7.4l-5.8-7.58-6.63 7.58H.48l8.6-9.83L0 1.2h7.59l5.24 6.93zm-1.29 19.4h2.04L6.48 3.27H4.3z"/></svg></a></li>
+  <li><a href="https://www.instagram.com/ricardommartins/" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a></li>
+ </ul>
+ <footer>© Ricardo Martins</footer>
+</main>
+<script>
+(function(){
+ var pick=function(l){document.documentElement.lang=l==='pt'?'pt-BR':'en';
+  document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+  document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+  try{localStorage.setItem('lang',l)}catch(e){}};
+ var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+ var l=saved||((navigator.language||'').toLowerCase().indexOf('pt')===0?'pt':'en');
+ pick(l);
+ document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){pick(b.dataset.l)}});
+})();
+</script>
+</body>
 </html>
